@@ -1,0 +1,160 @@
+/* style.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #fdf2f8;
+  color: #4a1d34;
+}
+
+.topbar {
+  background-color: #f472b6;
+  color: #ffffff;
+  padding: 16px 24px;
+  text-align: center;
+}
+
+.topbar h1 {
+  font-size: 22px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.panel {
+  background-color: #ffffff;
+  border: 1px solid #fbcfe8;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.panel h2 {
+  color: #be185d;
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: #831843;
+}
+
+input {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+  border: 1px solid #f9a8d4;
+  border-radius: 6px;
+  background-color: #fff5f7;
+  color: #4a1d34;
+  outline: none;
+}
+
+input:focus {
+  border-color: #ec4899;
+  background-color: #ffffff;
+}
+
+.btn-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+button {
+  background-color: #ec4899;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #db2777;
+}
+
+button.btn-light {
+  background-color: #f9a8d4;
+  color: #831843;
+}
+
+button.btn-light:hover {
+  background-color: #f472b6;
+  color: #ffffff;
+}
+
+button.edit {
+  background-color: #f472b6;
+  padding: 5px 9px;
+  font-size: 12px;
+}
+
+button.danger {
+  background-color: #e11d48;
+  padding: 5px 9px;
+  font-size: 12px;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.toolbar h2 {
+  margin-bottom: 0;
+}
+
+.search-box {
+  display: flex;
+  gap: 8px;
+}
+
+.search-box input {
+  width: 140px;
+  margin-bottom: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border-bottom: 1px solid #fce7f3;
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  background-color: #fce7f3;
+  color: #9d174d;
+}
+
+tr:hover {
+  background-color: #fdf2f8;
+}
+
+@media (max-width: 800px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
